@@ -1663,22 +1663,25 @@ audio {
 }
 
 .memory-btn{
-    background:linear-gradient(45deg,#ff5fa2,#ff85c1);
-    color:white;
+    display:inline-block;
+    padding:16px 38px;
     border:none;
-    padding:15px 35px;
-    font-size:22px;
-    font-weight:bold;
     border-radius:50px;
+    background:linear-gradient(135deg,#ff6fb5,#a855f7);
+    color:white;
+    font-size:20px;
+    font-family:'Lora', serif;
+    font-weight:600;
+    text-decoration:none;
+    box-shadow:0 10px 25px rgba(255,105,180,.35);
+    transition:all .35s ease;
     cursor:pointer;
-    box-shadow:0 0 20px rgba(255,105,180,.5);
-    transition:.3s;
-    animation:pulse 2s infinite;
 }
 
 .memory-btn:hover{
-    transform:scale(1.08);
-    box-shadow:0 0 30px rgba(255,105,180,.8);
+    transform:translateY(-4px) scale(1.05);
+    box-shadow:0 15px 35px rgba(168,85,247,.45);
+    color:white;
 }
 
 @keyframes pulse{
