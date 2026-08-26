@@ -1,26 +1,24 @@
-Happy Birthday
+# 🎂 Happy Birthday Sanika
 
-A Happy Birthday animation design in CSS3, HTML5.
+A colorful, animated Happy Birthday website built with HTML5, CSS3, and JavaScript — made especially to celebrate Sanika's birthday. 🎉
 
-URL : https://hungry-visvesvaraya-19d461.netlify.app/
+### 🔗 Live Site
+https://12jadhavsai2006.github.io/Birthday-For-Sanika/
 
-Original Project URL: http://ayusharma.github.io/birthday/
 
-Technology Used: HTML5 CSS3 jQuery  GNU/Linux Digital Ocean as VPS GIMP
+## ✨ Features
+- Festive birthday-themed animations
+- Clean, responsive design for mobile & desktop
+- Personalized birthday message
+- Simple, lightweight — no frameworks needed
 
-# Setup
+## 🛠️ Built With
+- HTML5 – Structure
+- CSS3 – Styling & animations
+- JavaScript – Interactivity
 
-## If you have python installed:
-```
-cd Birthday
-```
-
-&& 
-
-```
-python -m SimpleHTTPServer --port  8081
-```
-
+## 💌 About
+Made with love to make Sanika's birthday a little more special. 🎁❤️
 visit http://localhost:8081 in your browser.
 
 ## If you have nodejs installed
