@@ -1,4 +1,4 @@
-# 🎂 Happy Birthday Sanika
+# 🎂 Happy Birthday Gauri
 
 A colorful, animated Happy Birthday website built with HTML5, CSS3, and JavaScript — made especially to celebrate Sanika's birthday. 🎉
 
